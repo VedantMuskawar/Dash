@@ -1,0 +1,20 @@
+{
+  "name": "dash-data-migrations",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "tsc -p .",
+    "start": "TS_NODE_PROJECT=tsconfig.json ts-node src/migrate-clients.ts",
+    "delete-old-clients": "TS_NODE_PROJECT=tsconfig.json ts-node src/delete-old-clients.ts",
+    "lint": "tsc --noEmit"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "firebase-admin": "^13.6.0"
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.2",
+    "typescript": "^5.6.3"
+  }
+}

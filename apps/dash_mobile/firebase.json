@@ -1,0 +1,30 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "dash-6866c",
+          "appId": "1:56815224884:android:b40132b82a669f365ca261",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/config/firebase_options.dart": {
+          "projectId": "dash-6866c",
+          "configurations": {
+            "android": "1:56815224884:android:b40132b82a669f365ca261"
+          }
+        }
+      }
+    }
+  },
+  "firestore": {
+    "database": "(default)",
+    "location": "asia-south1",
+    "rules": "../firestore.rules",
+    "indexes": "../firestore.indexes.json"
+  },
+  "storage": {
+    "rules": "../storage.rules"
+  }
+}
